@@ -53,6 +53,9 @@ const ContentIFrame = ({
     handleModalClose,
   } = hooks.useModalIFrameData();
 
+  // #Manprax
+  hooks.useA4iLangSync({ elementId });
+
   const contentIFrameProps = {
     id: elementId,
     src: iframeUrl,
